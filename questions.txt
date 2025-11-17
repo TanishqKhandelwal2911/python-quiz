@@ -1,0 +1,104 @@
+What is the output of print(2 ** 3)?
+A. 5
+B. 6
+C. 8
+D. 9
+C
+
+Which keyword is used to create a function in Python?
+A. func
+B. define
+C. def
+D. function
+C
+
+Which data type is immutable in Python?
+A. list
+B. dictionary
+C. set
+D. tuple
+D
+
+Which module is used to generate random numbers in Python?
+A. math
+B. os
+C. random
+D. numbers
+C
+
+What is the correct file extension for Python files?
+A. .pt
+B. .pyt
+C. .py
+D. .python
+C
+
+What does the len() function do?
+A. Returns largest number
+B. Returns length of an object
+C. Deletes an item
+D. Adds two numbers
+B
+
+Which of these is a valid variable name?
+A. 2name
+B. my-name
+C. my_name
+D. my name
+C
+
+Which operator is used for floor division?
+A. /
+B. %
+C. //
+D. **
+C
+
+What will print("Hello"[1]) output?
+A. H
+B. e
+C. l
+D. o
+B
+
+Which keyword is used to terminate a loop?
+A. stop
+B. quit
+C. break
+D. exit
+C
+
+Which function is used to take input from the user?
+A. get()
+B. scan()
+C. read()
+D. input()
+D
+
+What type of error is caused by wrong indentation?
+A. Syntax Error
+B. Runtime Error
+C. Logical Error
+D. Type Error
+A
+
+Which collection is ordered and changeable?
+A. List
+B. Set
+C. Tuple
+D. String
+A
+
+Which function converts a value to string?
+A. int()
+B. chr()
+C. str()
+D. ord()
+C
+
+Which loop runs until a condition becomes false?
+A. for loop
+B. repeat loop
+C. while loop
+D. until loop
+C
